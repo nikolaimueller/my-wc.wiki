@@ -1,6 +1,4 @@
-# WCSelectBox Component
-
-__WCSelectBox (&lt;wc-select-box&gt;)__  
+## WCSelectBox (&lt;wc-select-box&gt;) 
 source: `my-wc/components/wc-select-box/WCSelectBox.js`
 
 A data driven Select-Box webcomponent.  
