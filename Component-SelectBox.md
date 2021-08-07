@@ -1,7 +1,9 @@
-# MY-WC Select Box Component
+# WCSelectBox Component
 
 __WCSelectBox (&lt;wc-select-box&gt;)__  
-A data driven Select-Box.  
+source: `my-wc/components/wc-select-box/WCSelectBox.js`
+
+A data driven Select-Box webcomponent.  
 Wraps an HTML5 &lt;select&gt; element to render given data and fires an custom event when an &lt;option&gt; has been selected.
 
 __EVENTS__
