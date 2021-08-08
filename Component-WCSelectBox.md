@@ -21,13 +21,22 @@ __ATTRIBUTES__
 
 __METHODS__
 
-* `setData`(`data`): set the `data` object and start rendering the select element. 
+* `setData`(`data`, `selectedId`): set the `data` object and start rendering the select element. 
     + `data`: array of objects from which the &lt;select&gt; element will be provisioned. Each object will be rendered as &lt;option&gt; element:  
     ```
     [{id:1, text:'Henry'}, ...]
     ```
     Optionally an data object can also have a `children` property, containing more data objects to be rendered as &lt;optgroup&gt; element with &lt;option&gt; child elements.  
     The example sources came along with MOCK_DATA showing this.
+    + `selectedId`: (optional) id of the option to be selected
+
+* `setSelected`(`id`): an Array of id's (option values) to be selected
+
+__Setting selected options:__
+
+* Options can be pre-selected implicitly by data, i.e: `[... {id:123, text:'My Item', selected: true} ...]` when calling `setData(data)`
+* Options can be pre-selected by giving an (optional) array of option id's to `setData(data, [9,12])`
+* Options can also be selected after rendering and one by one, by calling `setSelected(id)`
 
 __Example Sources:__
 
